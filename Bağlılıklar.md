@@ -3,6 +3,7 @@ Welcome to the sa-delphizone wiki!
 1-Aşadağıda listesini verdiğim NodeJS ve Bağlılıklarını kullandım
 
 Dep
+       
         body-parser@1.19.0  		JSON Parser
 
     	express@4.16.4			Default NodeJS Lib
@@ -17,4 +18,4 @@ Dep
 
 DevDep 
  
-        handlebars@4.5.0		HtML Render Dev Options
+         handlebars@4.5.0		HtML Render Dev Options
