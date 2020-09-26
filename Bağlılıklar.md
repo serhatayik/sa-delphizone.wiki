@@ -1,6 +1,4 @@
-Welcome to the sa-delphizone wiki!
-
-1-Aşadağıda listesini verdiğim NodeJS ve Bağlılıklarını kullandım
+Aşadağıda listesini verdiğim NodeJS bağlılıklarını kullandım
 
 Dep
        
